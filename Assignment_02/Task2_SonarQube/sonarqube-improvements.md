@@ -26,7 +26,7 @@ This document tracks the implementation of SonarQube analysis and improvements m
 
 | Component | Status | Details |
 |-----------|--------|---------|
-| **SonarCloud Account** | ✅ Complete | Organization: `rynorbu` |
+| **SonarCloud Account** | ✅ Complete | Organization: `liberationzany` |
 | **GitHub Integration** | ✅ Complete | Auto-analysis via Actions |
 | **Backend Workflow** | ✅ Complete | `sonarcloud-backend.yml` |
 | **Frontend Workflow** | ✅ Complete | `sonarcloud-frontend.yml` |

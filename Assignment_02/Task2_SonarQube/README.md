@@ -78,7 +78,7 @@ This folder contains all deliverables for Task 2 - Static Application Security T
 - ✅ `.github/workflows/sonarcloud-frontend.yml` - Frontend analysis on every push
 
 ### SonarCloud Project
-- **Organization**: rynorbu
+- **Organization**: liberationzany
 - **Project**: SWE302 Assignment 2 - RealWorld Full Stack
 - **URL**: https://sonarcloud.io/project/overview?id=SWE302_Assignment_2_RealWorld_Full_Stack
 - **Status**: Active, analyzing on every commit
@@ -144,7 +144,7 @@ npm test -- --coverage --watchAll=false
 ```
 
 ### GitHub Actions
-Visit: https://github.com/Rynorbu/AS2025_SWE302_Assignments/actions
+Visit: https://github.com/liberationzany/AS2025_SWE302_02230300_-Assignment/actions
 
 ### SonarCloud Dashboard
 Visit: https://sonarcloud.io/project/overview?id=SWE302_Assignment_2_RealWorld_Full_Stack

@@ -3,7 +3,7 @@
 **Review Date:** December 1, 2025  
 **Reviewer:** Security Analysis Team  
 **Project:** AS2025_SWE302_Assignments (Backend + Frontend)  
-**SonarCloud URL:** https://sonarcloud.io/project/security_hotspots?id=Rynorbu_AS2025_SWE302_Assignments
+**SonarCloud URL:** https://sonarcloud.io/project/security_hotspots?id=liberationzany_realworld-backend
 
 ---
 

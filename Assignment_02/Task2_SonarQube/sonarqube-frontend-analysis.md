@@ -18,7 +18,7 @@ Visit the SonarCloud dashboard link above and document:
 
 **Project:** react-redux-realworld-example-app  
 **Analysis Date:** December 1, 2025  
-**SonarCloud URL:** https://sonarcloud.io/project/overview?id=Rynorbu_AS2025_SWE302_Assignments  
+**SonarCloud URL:** https://sonarcloud.io/project/overview?id=liberationzany_realworld-frontend  
 **Analysis Method:** GitHub Actions CI/CD
 
 ---

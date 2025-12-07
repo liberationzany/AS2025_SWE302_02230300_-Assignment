@@ -112,7 +112,7 @@ Modernized 7 components with deprecated lifecycle methods:
    - Status: ✅ Running successfully
 
 #### SonarCloud Project Configuration
-- **Organization**: rynorbu
+- **Organization**: liberationzany
 - **Project Key**: SWE302_Assignment_2_RealWorld_Full_Stack
 - **Branches**: main (primary analysis)
 - **Status**: Active, analyzing on every commit

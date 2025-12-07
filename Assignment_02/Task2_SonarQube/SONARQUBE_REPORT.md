@@ -37,7 +37,7 @@ This report documents the complete implementation and analysis of SonarQube for 
 
 ### 1.1 Cloud Platform Setup
 
-**Organization:** `rynorbu`  
+**Organization:** `liberationzany`  
 **Project Key:** `SWE302_Assignment_2_RealWorld_Full_Stack`  
 **Project URL:** https://sonarcloud.io/project/overview?id=SWE302_Assignment_2_RealWorld_Full_Stack
 
@@ -759,10 +759,10 @@ This implementation demonstrates industry-standard practices:
 
 ### SonarCloud Project
 - **Dashboard:** https://sonarcloud.io/project/overview?id=SWE302_Assignment_2_RealWorld_Full_Stack
-- **Organization:** https://sonarcloud.io/organizations/rynorbu
+- **Organization:** https://sonarcloud.io/organizations/liberationzany
 
 ### GitHub Repository
-- **Repository:** https://github.com/Rynorbu/AS2025_SWE302_Assignments
+- **Repository:** https://github.com/liberationzany/AS2025_SWE302_02230300_-Assignment
 - **Backend Workflow:** `.github/workflows/sonarcloud-backend.yml`
 - **Frontend Workflow:** `.github/workflows/sonarcloud-frontend.yml`
 
