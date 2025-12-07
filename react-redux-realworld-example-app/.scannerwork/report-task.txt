@@ -1,0 +1,7 @@
+organization=liberationzany
+projectKey=liberationzany_realworld-frontend
+serverUrl=https://sonarcloud.io
+serverVersion=8.0.0.77094
+dashboardUrl=https://sonarcloud.io/dashboard?id=liberationzany_realworld-frontend
+ceTaskId=AZr6u9RwJep0cRA_WkDw
+ceTaskUrl=https://sonarcloud.io/api/ce/task?id=AZr6u9RwJep0cRA_WkDw
