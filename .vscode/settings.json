@@ -1,0 +1,6 @@
+{
+    "sonarlint.connectedMode.project": {
+        "connectionId": "liberationzany",
+        "projectKey": "liberationzany_realworld-frontend"
+    }
+}

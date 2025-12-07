@@ -1,0 +1,550 @@
+à`
+users.UserModelValidator.BindÇ
+x/C:/Users/zeroe/OneDrive/Desktop/AS2025_SWE302_02230300_-Assignment/golang-gin-realworld-example-app/users/validators.go  ($"1*)
+2 ("
+ (
+
+errerror*ú4
+3 (-ë
+é
+ ($ò
+%2ëstruct{Username string "form:\"username\" json:\"username\" binding:\"required,alphanum,min=4,max=255\""; Email string "form:\"email\" json:\"email\" binding:\"required,email\""; Password string "form:\"password\" json:\"password\" binding:\"required,min=8,max=255\""; Bio string "form:\"bio\" json:\"bio\" binding:\"max=1024\""; Image string "form:\"image\" json:\"image\" binding:\"omitempty,url\""}"__id*‡
+
+__unknown_file (√*¿
+!
+self*users.UserModelValidator"ö
+Userëstruct{Username string "form:\"username\" json:\"username\" binding:\"required,alphanum,min=4,max=255\""; Email string "form:\"email\" json:\"email\" binding:\"required,email\""; Password string "form:\"password\" json:\"password\" binding:\"required,min=8,max=255\""; Bio string "form:\"bio\" json:\"bio\" binding:\"max=1024\""; Image string "form:\"image\" json:\"image\" binding:\"omitempty,url\""}Û
+
+ (-
+%3string"__id*œ
+
+__unknown_file (≤*Ø
+ò
+%2ëstruct{Username string "form:\"username\" json:\"username\" binding:\"required,alphanum,min=4,max=255\""; Email string "form:\"email\" json:\"email\" binding:\"required,email\""; Password string "form:\"password\" json:\"password\" binding:\"required,min=8,max=255\""; Bio string "form:\"bio\" json:\"bio\" binding:\"max=1024\""; Image string "form:\"image\" json:\"image\" binding:\"omitempty,url\""}"
+Usernamestringã
+à
+ (
+%4users.UserModel"__id*_
+
+__unknown_file (C*A
+!
+self*users.UserModelValidator"
+	userModelusers.UserModelk
+i
+ (+
+
+%4users.UserModel"
+Usernamestring"__id**
+
+__unknown_file (
+
+%3stringë
+é
+   (!ò
+%5ëstruct{Username string "form:\"username\" json:\"username\" binding:\"required,alphanum,min=4,max=255\""; Email string "form:\"email\" json:\"email\" binding:\"required,email\""; Password string "form:\"password\" json:\"password\" binding:\"required,min=8,max=255\""; Bio string "form:\"bio\" json:\"bio\" binding:\"max=1024\""; Image string "form:\"image\" json:\"image\" binding:\"omitempty,url\""}"__id*‡
+
+__unknown_file (√*¿
+!
+self*users.UserModelValidator"ö
+Userëstruct{Username string "form:\"username\" json:\"username\" binding:\"required,alphanum,min=4,max=255\""; Email string "form:\"email\" json:\"email\" binding:\"required,email\""; Password string "form:\"password\" json:\"password\" binding:\"required,min=8,max=255\""; Bio string "form:\"bio\" json:\"bio\" binding:\"max=1024\""; Image string "form:\"image\" json:\"image\" binding:\"omitempty,url\""}
+Ì
+   ('
+%6string"__id*Ã
+
+__unknown_file (Ø*¨
+ò
+%5ëstruct{Username string "form:\"username\" json:\"username\" binding:\"required,alphanum,min=4,max=255\""; Email string "form:\"email\" json:\"email\" binding:\"required,email\""; Password string "form:\"password\" json:\"password\" binding:\"required,min=8,max=255\""; Bio string "form:\"bio\" json:\"bio\" binding:\"max=1024\""; Image string "form:\"image\" json:\"image\" binding:\"omitempty,url\""}"
+Emailstringã
+à
+   (
+%7users.UserModel"__id*_
+
+__unknown_file (C*A
+!
+self*users.UserModelValidator"
+	userModelusers.UserModelh
+f
+   ((
+
+%7users.UserModel"
+Emailstring"__id**
+
+__unknown_file (
+
+%6stringë
+é
+! !(ò
+%8ëstruct{Username string "form:\"username\" json:\"username\" binding:\"required,alphanum,min=4,max=255\""; Email string "form:\"email\" json:\"email\" binding:\"required,email\""; Password string "form:\"password\" json:\"password\" binding:\"required,min=8,max=255\""; Bio string "form:\"bio\" json:\"bio\" binding:\"max=1024\""; Image string "form:\"image\" json:\"image\" binding:\"omitempty,url\""}"__id*‡
+
+__unknown_file (√*¿
+!
+self*users.UserModelValidator"ö
+Userëstruct{Username string "form:\"username\" json:\"username\" binding:\"required,alphanum,min=4,max=255\""; Email string "form:\"email\" json:\"email\" binding:\"required,email\""; Password string "form:\"password\" json:\"password\" binding:\"required,min=8,max=255\""; Bio string "form:\"bio\" json:\"bio\" binding:\"max=1024\""; Image string "form:\"image\" json:\"image\" binding:\"omitempty,url\""}Ó
+Î
+! !(#
+%9string"__id* 
+
+__unknown_file (≠*™
+ò
+%8ëstruct{Username string "form:\"username\" json:\"username\" binding:\"required,alphanum,min=4,max=255\""; Email string "form:\"email\" json:\"email\" binding:\"required,email\""; Password string "form:\"password\" json:\"password\" binding:\"required,min=8,max=255\""; Bio string "form:\"bio\" json:\"bio\" binding:\"max=1024\""; Image string "form:\"image\" json:\"image\" binding:\"omitempty,url\""}"
+Biostringå
+â
+! !(
+%10users.UserModel"__id*_
+
+__unknown_file (C*A
+!
+self*users.UserModelValidator"
+	userModelusers.UserModelg
+e
+! !('
+
+%10users.UserModel"
+Biostring"__id**
+
+__unknown_file (
+
+%9stringí
+è
+# #(ô
+%11ëstruct{Username string "form:\"username\" json:\"username\" binding:\"required,alphanum,min=4,max=255\""; Email string "form:\"email\" json:\"email\" binding:\"required,email\""; Password string "form:\"password\" json:\"password\" binding:\"required,min=8,max=255\""; Bio string "form:\"bio\" json:\"bio\" binding:\"max=1024\""; Image string "form:\"image\" json:\"image\" binding:\"omitempty,url\""}"__id*‡
+
+__unknown_file (√*¿
+!
+self*users.UserModelValidator"ö
+Userëstruct{Username string "form:\"username\" json:\"username\" binding:\"required,alphanum,min=4,max=255\""; Email string "form:\"email\" json:\"email\" binding:\"required,email\""; Password string "form:\"password\" json:\"password\" binding:\"required,min=8,max=255\""; Bio string "form:\"bio\" json:\"bio\" binding:\"max=1024\""; Image string "form:\"image\" json:\"image\" binding:\"omitempty,url\""}ı
+Ú
+# #(
+%12string"__id*–
+
+__unknown_file (≥*∞
+ô
+%11ëstruct{Username string "form:\"username\" json:\"username\" binding:\"required,alphanum,min=4,max=255\""; Email string "form:\"email\" json:\"email\" binding:\"required,email\""; Password string "form:\"password\" json:\"password\" binding:\"required,min=8,max=255\""; Bio string "form:\"bio\" json:\"bio\" binding:\"max=1024\""; Image string "form:\"image\" json:\"image\" binding:\"omitempty,url\""}"
+PasswordstringÄ
+~
+# #(1
+%13untyped string"__id*U
+
+__unknown_file (9*7
+
+commonUNKNOWN""
+NBRandomPassworduntyped stringt
+r
+# #(1
+%14"	__compare*
+# #(
+!=*
+# #(
+
+%12string*#
+# #(1
+
+%13untyped string*
+4
+5*£
+4$ $(0å
+â
+$ $(
+%15users.UserModel"__id*_
+
+__unknown_file (C*A
+!
+self*users.UserModelValidator"
+	userModelusers.UserModelí
+è
+$ $(&ô
+%16ëstruct{Username string "form:\"username\" json:\"username\" binding:\"required,alphanum,min=4,max=255\""; Email string "form:\"email\" json:\"email\" binding:\"required,email\""; Password string "form:\"password\" json:\"password\" binding:\"required,min=8,max=255\""; Bio string "form:\"bio\" json:\"bio\" binding:\"max=1024\""; Image string "form:\"image\" json:\"image\" binding:\"omitempty,url\""}"__id*‡
+
+__unknown_file (√*¿
+!
+self*users.UserModelValidator"ö
+Userëstruct{Username string "form:\"username\" json:\"username\" binding:\"required,alphanum,min=4,max=255\""; Email string "form:\"email\" json:\"email\" binding:\"required,email\""; Password string "form:\"password\" json:\"password\" binding:\"required,min=8,max=255\""; Bio string "form:\"bio\" json:\"bio\" binding:\"max=1024\""; Image string "form:\"image\" json:\"image\" binding:\"omitempty,url\""}ı
+Ú
+$ $(/
+%17string"__id*–
+
+__unknown_file (≥*∞
+ô
+%16ëstruct{Username string "form:\"username\" json:\"username\" binding:\"required,alphanum,min=4,max=255\""; Email string "form:\"email\" json:\"email\" binding:\"required,email\""; Password string "form:\"password\" json:\"password\" binding:\"required,min=8,max=255\""; Bio string "form:\"bio\" json:\"bio\" binding:\"max=1024\""; Image string "form:\"image\" json:\"image\" binding:\"omitempty,url\""}"
+Passwordstrings
+q
+$ $(0
+%18"users.UserModel.setPassword*$
+$ $(
+
+%15users.UserModel*
+$ $(/
+
+%17string*
+5*Ä
+5& &(í
+è
+& &(ô
+%19ëstruct{Username string "form:\"username\" json:\"username\" binding:\"required,alphanum,min=4,max=255\""; Email string "form:\"email\" json:\"email\" binding:\"required,email\""; Password string "form:\"password\" json:\"password\" binding:\"required,min=8,max=255\""; Bio string "form:\"bio\" json:\"bio\" binding:\"max=1024\""; Image string "form:\"image\" json:\"image\" binding:\"omitempty,url\""}"__id*‡
+
+__unknown_file (√*¿
+!
+self*users.UserModelValidator"ö
+Userëstruct{Username string "form:\"username\" json:\"username\" binding:\"required,alphanum,min=4,max=255\""; Email string "form:\"email\" json:\"email\" binding:\"required,email\""; Password string "form:\"password\" json:\"password\" binding:\"required,min=8,max=255\""; Bio string "form:\"bio\" json:\"bio\" binding:\"max=1024\""; Image string "form:\"image\" json:\"image\" binding:\"omitempty,url\""}Ú
+Ô
+& &(
+%20string"__id*Õ
+
+__unknown_file (∞*≠
+ô
+%19ëstruct{Username string "form:\"username\" json:\"username\" binding:\"required,alphanum,min=4,max=255\""; Email string "form:\"email\" json:\"email\" binding:\"required,email\""; Password string "form:\"password\" json:\"password\" binding:\"required,min=8,max=255\""; Bio string "form:\"bio\" json:\"bio\" binding:\"max=1024\""; Image string "form:\"image\" json:\"image\" binding:\"omitempty,url\""}"
+Imagestring_
+]
+& &(
+%21"	__compare*
+& &(
+!=*
+& &(
+
+%20string*
+& &( *
+7
+8*ò
+7' '()í
+è
+' '(#ô
+%22ëstruct{Username string "form:\"username\" json:\"username\" binding:\"required,alphanum,min=4,max=255\""; Email string "form:\"email\" json:\"email\" binding:\"required,email\""; Password string "form:\"password\" json:\"password\" binding:\"required,min=8,max=255\""; Bio string "form:\"bio\" json:\"bio\" binding:\"max=1024\""; Image string "form:\"image\" json:\"image\" binding:\"omitempty,url\""}"__id*‡
+
+__unknown_file (√*¿
+!
+self*users.UserModelValidator"ö
+Userëstruct{Username string "form:\"username\" json:\"username\" binding:\"required,alphanum,min=4,max=255\""; Email string "form:\"email\" json:\"email\" binding:\"required,email\""; Password string "form:\"password\" json:\"password\" binding:\"required,min=8,max=255\""; Bio string "form:\"bio\" json:\"bio\" binding:\"max=1024\""; Image string "form:\"image\" json:\"image\" binding:\"omitempty,url\""}Ú
+Ô
+' '()
+%23string"__id*Õ
+
+__unknown_file (∞*≠
+ô
+%22ëstruct{Username string "form:\"username\" json:\"username\" binding:\"required,alphanum,min=4,max=255\""; Email string "form:\"email\" json:\"email\" binding:\"required,email\""; Password string "form:\"password\" json:\"password\" binding:\"required,min=8,max=255\""; Bio string "form:\"bio\" json:\"bio\" binding:\"max=1024\""; Image string "form:\"image\" json:\"image\" binding:\"omitempty,url\""}"
+Imagestringå
+â
+' '(
+%24users.UserModel"__id*_
+
+__unknown_file (C*A
+!
+self*users.UserModelValidator"
+	userModelusers.UserModelk
+i
+' '(*
+
+%24users.UserModel"
+Image*string"__id*+
+
+__unknown_file (
+
+%23string*
+8*
+8) )("
+) )( *˜
+1 (∫
+∑
+ (
+%0"realworld-backend/common.Bind*
+ (
+
+commonUNKNOWN*4
+ ((
+&
+c!*github.com/gin-gonic/gin.Context*/
+ (#
+!
+self*users.UserModelValidatorD
+B
+ (
+errerror"__id*"
+
+__unknown_file (
+
+%0]
+[
+ (
+%1"	__compare*
+ (
+
+!=*
+ (
+
+errerror*
+ ( *
+2
+3:2
+% (3&
+c!*github.com/gin-gonic/gin.ContextB H÷
+-realworld-backend/users.NewUserModelValidatorÇ
+x/C:/Users/zeroe/OneDrive/Desktop/AS2025_SWE302_02230300_-Assignment/golang-gin-realworld-example-app/users/validators.go- -("1*ñ
+1. .(+FD
+. .(+
+%0users.UserModelValidator"users.UserModelValidatorÄ
+~
+. .(+.
+userModelValidatorusers.UserModelValidator"__id*<
+
+__unknown_file ( 
+
+%0users.UserModelValidator"<
+0 0(0
+.
+userModelValidatorusers.UserModelValidatorB HªB
+5realworld-backend/users.NewUserModelValidatorFillWithÇ
+x/C:/Users/zeroe/OneDrive/Desktop/AS2025_SWE302_02230300_-Assignment/golang-gin-realworld-example-app/users/validators.go3 3(""1*ú
+2; ;(2r
+p
+;# ;(2
+%11*string"__id*N
+
+__unknown_file (2*0
+
+	userModelusers.UserModel"
+Image*stringü
+ú
+; ;(ô
+%12ëstruct{Username string "form:\"username\" json:\"username\" binding:\"required,alphanum,min=4,max=255\""; Email string "form:\"email\" json:\"email\" binding:\"required,email\""; Password string "form:\"password\" json:\"password\" binding:\"required,min=8,max=255\""; Bio string "form:\"bio\" json:\"bio\" binding:\"max=1024\""; Image string "form:\"image\" json:\"image\" binding:\"omitempty,url\""}"__id*Ì
+
+__unknown_file (–*Õ
+.
+userModelValidatorusers.UserModelValidator"ö
+Userëstruct{Username string "form:\"username\" json:\"username\" binding:\"required,alphanum,min=4,max=255\""; Email string "form:\"email\" json:\"email\" binding:\"required,email\""; Password string "form:\"password\" json:\"password\" binding:\"required,min=8,max=255\""; Bio string "form:\"bio\" json:\"bio\" binding:\"max=1024\""; Image string "form:\"image\" json:\"image\" binding:\"omitempty,url\""}Ò
+Ó
+; ;(≠
+ô
+%12ëstruct{Username string "form:\"username\" json:\"username\" binding:\"required,alphanum,min=4,max=255\""; Email string "form:\"email\" json:\"email\" binding:\"required,email\""; Password string "form:\"password\" json:\"password\" binding:\"required,min=8,max=255\""; Bio string "form:\"bio\" json:\"bio\" binding:\"max=1024\""; Image string "form:\"image\" json:\"image\" binding:\"omitempty,url\""}"
+Imagestring"__id*,
+
+__unknown_file (
+
+%11*string*
+3*K
+3= =("<
+= =(0
+.
+userModelValidatorusers.UserModelValidator*›3
+14 4(.a
+_
+4 4(.
+%0"-realworld-backend/users.NewUserModelValidator*
+
+__unknown_file ( f
+d
+4 4(..
+userModelValidatorusers.UserModelValidator"__id*"
+
+__unknown_file (
+
+%0r
+p
+5$ 5(6
+%1string"__id*P
+
+__unknown_file (4*2
+
+	userModelusers.UserModel"
+Usernamestringû
+õ
+5 5(ò
+%2ëstruct{Username string "form:\"username\" json:\"username\" binding:\"required,alphanum,min=4,max=255\""; Email string "form:\"email\" json:\"email\" binding:\"required,email\""; Password string "form:\"password\" json:\"password\" binding:\"required,min=8,max=255\""; Bio string "form:\"bio\" json:\"bio\" binding:\"max=1024\""; Image string "form:\"image\" json:\"image\" binding:\"omitempty,url\""}"__id*Ì
+
+__unknown_file (–*Õ
+.
+userModelValidatorusers.UserModelValidator"ö
+Userëstruct{Username string "form:\"username\" json:\"username\" binding:\"required,alphanum,min=4,max=255\""; Email string "form:\"email\" json:\"email\" binding:\"required,email\""; Password string "form:\"password\" json:\"password\" binding:\"required,min=8,max=255\""; Bio string "form:\"bio\" json:\"bio\" binding:\"max=1024\""; Image string "form:\"image\" json:\"image\" binding:\"omitempty,url\""}Ò
+Ó
+5 5(!Ø
+ò
+%2ëstruct{Username string "form:\"username\" json:\"username\" binding:\"required,alphanum,min=4,max=255\""; Email string "form:\"email\" json:\"email\" binding:\"required,email\""; Password string "form:\"password\" json:\"password\" binding:\"required,min=8,max=255\""; Bio string "form:\"bio\" json:\"bio\" binding:\"max=1024\""; Image string "form:\"image\" json:\"image\" binding:\"omitempty,url\""}"
+Usernamestring"__id**
+
+__unknown_file (
+
+%1stringo
+m
+6! 6(0
+%3string"__id*M
+
+__unknown_file (1*/
+
+	userModelusers.UserModel"
+Emailstringû
+õ
+6 6(ò
+%4ëstruct{Username string "form:\"username\" json:\"username\" binding:\"required,alphanum,min=4,max=255\""; Email string "form:\"email\" json:\"email\" binding:\"required,email\""; Password string "form:\"password\" json:\"password\" binding:\"required,min=8,max=255\""; Bio string "form:\"bio\" json:\"bio\" binding:\"max=1024\""; Image string "form:\"image\" json:\"image\" binding:\"omitempty,url\""}"__id*Ì
+
+__unknown_file (–*Õ
+.
+userModelValidatorusers.UserModelValidator"ö
+Userëstruct{Username string "form:\"username\" json:\"username\" binding:\"required,alphanum,min=4,max=255\""; Email string "form:\"email\" json:\"email\" binding:\"required,email\""; Password string "form:\"password\" json:\"password\" binding:\"required,min=8,max=255\""; Bio string "form:\"bio\" json:\"bio\" binding:\"max=1024\""; Image string "form:\"image\" json:\"image\" binding:\"omitempty,url\""}Ó
+Î
+6 6(¨
+ò
+%4ëstruct{Username string "form:\"username\" json:\"username\" binding:\"required,alphanum,min=4,max=255\""; Email string "form:\"email\" json:\"email\" binding:\"required,email\""; Password string "form:\"password\" json:\"password\" binding:\"required,min=8,max=255\""; Bio string "form:\"bio\" json:\"bio\" binding:\"max=1024\""; Image string "form:\"image\" json:\"image\" binding:\"omitempty,url\""}"
+Emailstring"__id**
+
+__unknown_file (
+
+%3stringm
+k
+7 7(,
+%5string"__id*K
+
+__unknown_file (/*-
+
+	userModelusers.UserModel"
+Biostringû
+õ
+7 7(ò
+%6ëstruct{Username string "form:\"username\" json:\"username\" binding:\"required,alphanum,min=4,max=255\""; Email string "form:\"email\" json:\"email\" binding:\"required,email\""; Password string "form:\"password\" json:\"password\" binding:\"required,min=8,max=255\""; Bio string "form:\"bio\" json:\"bio\" binding:\"max=1024\""; Image string "form:\"image\" json:\"image\" binding:\"omitempty,url\""}"__id*Ì
+
+__unknown_file (–*Õ
+.
+userModelValidatorusers.UserModelValidator"ö
+Userëstruct{Username string "form:\"username\" json:\"username\" binding:\"required,alphanum,min=4,max=255\""; Email string "form:\"email\" json:\"email\" binding:\"required,email\""; Password string "form:\"password\" json:\"password\" binding:\"required,min=8,max=255\""; Bio string "form:\"bio\" json:\"bio\" binding:\"max=1024\""; Image string "form:\"image\" json:\"image\" binding:\"omitempty,url\""}Ï
+È
+7 7(™
+ò
+%6ëstruct{Username string "form:\"username\" json:\"username\" binding:\"required,alphanum,min=4,max=255\""; Email string "form:\"email\" json:\"email\" binding:\"required,email\""; Password string "form:\"password\" json:\"password\" binding:\"required,min=8,max=255\""; Bio string "form:\"bio\" json:\"bio\" binding:\"max=1024\""; Image string "form:\"image\" json:\"image\" binding:\"omitempty,url\""}"
+Biostring"__id**
+
+__unknown_file (
+
+%5string
+}
+8$ 8(;
+%7untyped string"__id*U
+
+__unknown_file (9*7
+
+commonUNKNOWN""
+NBRandomPassworduntyped stringû
+õ
+8 8(ò
+%8ëstruct{Username string "form:\"username\" json:\"username\" binding:\"required,alphanum,min=4,max=255\""; Email string "form:\"email\" json:\"email\" binding:\"required,email\""; Password string "form:\"password\" json:\"password\" binding:\"required,min=8,max=255\""; Bio string "form:\"bio\" json:\"bio\" binding:\"max=1024\""; Image string "form:\"image\" json:\"image\" binding:\"omitempty,url\""}"__id*Ì
+
+__unknown_file (–*Õ
+.
+userModelValidatorusers.UserModelValidator"ö
+Userëstruct{Username string "form:\"username\" json:\"username\" binding:\"required,alphanum,min=4,max=255\""; Email string "form:\"email\" json:\"email\" binding:\"required,email\""; Password string "form:\"password\" json:\"password\" binding:\"required,min=8,max=255\""; Bio string "form:\"bio\" json:\"bio\" binding:\"max=1024\""; Image string "form:\"image\" json:\"image\" binding:\"omitempty,url\""}˘
+ˆ
+8 8(!Ø
+ò
+%8ëstruct{Username string "form:\"username\" json:\"username\" binding:\"required,alphanum,min=4,max=255\""; Email string "form:\"email\" json:\"email\" binding:\"required,email\""; Password string "form:\"password\" json:\"password\" binding:\"required,min=8,max=255\""; Bio string "form:\"bio\" json:\"bio\" binding:\"max=1024\""; Image string "form:\"image\" json:\"image\" binding:\"omitempty,url\""}"
+Passwordstring"__id*2
+
+__unknown_file (
+
+%7untyped stringq
+o
+: :(
+%9*string"__id*N
+
+__unknown_file (2*0
+
+	userModelusers.UserModel"
+Image*string_
+]
+: :(
+%10"	__compare*
+: :(
+!=*
+: :(
+
+%9*string*
+: :( *
+2
+3:(
+3# 3(6
+	userModelusers.UserModelB H›
+users.LoginValidator.BindÇ
+x/C:/Users/zeroe/OneDrive/Desktop/AS2025_SWE302_02230300_-Assignment/golang-gin-realworld-example-app/users/validators.goH H( "1*)
+2K K("
+K K(
+
+errerror*‹
+3N N('Ω
+∫
+N N(!∞
+%2©struct{Email string "form:\"email\" json:\"email\" binding:\"required,email\""; Password string "form:\"password\" json:\"password\" binding:\"required,min=8,max=255\""}"__id*Ù
+
+__unknown_file (◊*‘
+
+self*users.LoginValidator"≤
+User©struct{Email string "form:\"email\" json:\"email\" binding:\"required,email\""; Password string "form:\"password\" json:\"password\" binding:\"required,min=8,max=255\""}à
+Ö
+N N('
+%3string"__id*‰
+
+__unknown_file («*ƒ
+∞
+%2©struct{Email string "form:\"email\" json:\"email\" binding:\"required,email\""; Password string "form:\"password\" json:\"password\" binding:\"required,min=8,max=255\""}"
+Emailstringá
+Ñ
+N N(
+%4users.UserModel"__id*[
+
+__unknown_file (?*=
+
+self*users.LoginValidator"
+	userModelusers.UserModelh
+f
+N N((
+
+%4users.UserModel"
+Emailstring"__id**
+
+__unknown_file (
+
+%3string"
+O O( *Û
+1I I(∂
+≥
+I I(
+%0"realworld-backend/common.Bind*
+I I(
+
+commonUNKNOWN*4
+I I((
+&
+c!*github.com/gin-gonic/gin.Context*+
+I I(
+
+self*users.LoginValidatorD
+B
+I I(
+errerror"__id*"
+
+__unknown_file (
+
+%0]
+[
+J J(
+%1"	__compare*
+J J(
+
+!=*
+J J(
+
+errerror*
+J J( *
+2
+3:2
+H! H(/&
+c!*github.com/gin-gonic/gin.ContextB Hµ
+)realworld-backend/users.NewLoginValidatorÇ
+x/C:/Users/zeroe/OneDrive/Desktop/AS2025_SWE302_02230300_-Assignment/golang-gin-realworld-example-app/users/validators.goS S("1*˘
+1T T(#><
+T T(#
+%0users.LoginValidator"users.LoginValidatort
+r
+T T(#&
+loginValidatorusers.LoginValidator"__id*8
+
+__unknown_file (
+
+%0users.LoginValidator"4
+U U((
+&
+loginValidatorusers.LoginValidatorB H
